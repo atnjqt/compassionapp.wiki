@@ -1,6 +1,6 @@
 ## React-Flask-MongoDB + Docker Compose sample application
 
-> **CLONED BY ETIENNE J FROM MEDIUM.COM ARTICLE FOR TEST & DEV... 03/21/2022
+> **CLONED BY ETIENNE J FROM MEDIUM.COM ARTICLE FOR TEST & DEV... 03/28/2022
 
 ____________
 
