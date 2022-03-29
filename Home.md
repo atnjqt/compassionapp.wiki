@@ -4,9 +4,9 @@ Please see the following for documentation:
 
 ## Examples
 
-- Testing Meta App for **Instagram Basic API** example for CompassionMode App: [instagram-api-react-example.md](./instagram-api-react-example.md)
+- Testing Meta App for **Instagram Basic API** example for CompassionMode App: [instagram-api-react-example](./instagram-api-react-example)
 
-- Testing **Docker Compose example** on designing the application stack: [docker-compose-example.md](./docker-compose-example.md)
+- Testing **Docker Compose example** on designing the application stack: [docker-compose-example](./docker-compose-example)
 
 ## App Documentation
 
