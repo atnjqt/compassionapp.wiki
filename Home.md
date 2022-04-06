@@ -1,4 +1,4 @@
-# Welcome to the CompassionMode-app wiki!
+# Welcome to the CompassionMode app wiki!
 
 Please see the following for documentation:
 
