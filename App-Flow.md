@@ -1,5 +1,6 @@
 # Core features
 ## Compassion Practice
+Here, assuming that Etienne is the user
 There are two versions, for 1) other-compassion and 2) self-compassion. 
 
 ### Breathing
@@ -41,7 +42,7 @@ Example prompt (Now, try make wishes for people you know of, but not too well)
 
 <img src="https://github.com/atnjqt/compassionmode-app/blob/main/imgs/9.png" width=200>  
 
-1. Show the world map with lights indicating actual people
+1. Show the world map with lights indicating actual people  
 (In later version, mark the locations of other users who the user wished well in the map)
 <img src="https://github.com/atnjqt/compassionmode-app/blob/main/imgs/10.png" width=200>
 <img src="https://github.com/atnjqt/compassionmode-app/blob/main/imgs/11.png" width=200>  
