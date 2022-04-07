@@ -1,11 +1,12 @@
 ### Add whatever comes to your mind!
 CompassionMode  
-Ripple  
-Blankie  
-Kindly  
+Duos  
+Citta  
+Ripple    
 Metta  
-Candor  
 WeApp  
 MayApp  
+Echoes  
+
 
 
