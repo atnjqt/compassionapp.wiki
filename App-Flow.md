@@ -89,7 +89,7 @@ Example prompt: I hope I could [start typing]
 * Two options: 1) send invitation, 2) post the compassion video and tag friends
 
 ### Option 1. Send invitation
-<img src="https://github.com/atnjqt/compassionmode-app/blob/main/imgs/13.png" width=200>
+<img src="https://github.com/atnjqt/compassionmode-app/blob/main/imgs/13.png" width=300>
 
 Give options to share non-anonymously, share anonymously, or not share
 
@@ -98,7 +98,7 @@ Give options to share non-anonymously, share anonymously, or not share
 * Add an option to edit the video and post in your timeline
   * Can change order, take out images, add images, etc.
 
-<img src="https://github.com/atnjqt/compassionmode-app/blob/main/imgs/18.png" width=200>
+<img src="https://github.com/atnjqt/compassionmode-app/blob/main/imgs/18.png" width=300>
 
 * Tag the people included in the compassion video 
   * Network friends will be automatically tagged
@@ -116,7 +116,7 @@ Give options to share non-anonymously, share anonymously, or not share
   * Xx people received well-wishes
     * People who did compassion training x number of people in each video
 
-<img src="https://github.com/atnjqt/compassionmode-app/blob/main/imgs/19.png" width=200>
+<img src="https://github.com/atnjqt/compassionmode-app/blob/main/imgs/19.png" width=300>
 
 
 
