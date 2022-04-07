@@ -1,6 +1,6 @@
 # Core features
 ## Compassion Practice
-Here, assuming that Etienne is the user
+Here, assuming that Etienne is the user  
 There are two versions, for 1) other-compassion and 2) self-compassion. 
 
 ### Breathing
