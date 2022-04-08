@@ -44,8 +44,11 @@ Neutral people the user neither hates nor loves
 * Customize
   * Prioritize images of other app users
 
-## (Advanced) Enemies
-To be added to later versions as an optional feature
+## [Discuss] Difficult people
+1. (Later version) Add a function to swipe down if difficult
+2. One of the options will read "I don't like this person"
+3. Save this information
+4. In later practice (e.g., after a month of daily use, etc.), suggest if they would like to try doing the practice with difficult people. 
 
 # Wish phrases
 These are wish phrases that will be presented alongside the images
