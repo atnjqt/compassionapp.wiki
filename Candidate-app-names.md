@@ -1,7 +1,8 @@
 ### Add whatever comes to your mind!
 CompassionMode  
-Duos  
 Citta  
+Chita    
+Duo  
 Ripple    
 Metta  
 WeApp  
