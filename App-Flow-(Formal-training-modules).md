@@ -1,7 +1,7 @@
 # Core features
 ## Compassion Practice
 Here, assuming that Etienne is the user  
-There are two versions, for 1) other-compassion and 2) self-compassion. 
+There are two modules, for 1) other-compassion and 2) self-compassion. 
 
 ### Breathing
 * Both for the other- and self-compassion modules  
