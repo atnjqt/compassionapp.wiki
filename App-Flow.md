@@ -121,4 +121,23 @@ Give options to share non-anonymously, share anonymously, or not share
 
 
 
+# Good-to-have features for later version
+1. Images progress bar
+2. Ability to skip to next photo
+  
+3. Helpline
+  * Swipe down if difficult
+  * Example topics
+    * I don't "feel" any compassion
+      * Compassion is not just an emotion. Try focusing on the intention.
+    * I don't like this person
+      * Notice how you feel and stay curious. One way would be to just say “interesting!” and move on
+      * Can use this info for "difficult people" trials
+    * I feel exhausted
+      * Try self-compassion module first
+
+
+# [TBD] Bringing compassion training to natural social media habitat
+Create a plugin that detects faces on your device and adds wish phrases
+
 
