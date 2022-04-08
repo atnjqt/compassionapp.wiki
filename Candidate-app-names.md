@@ -1,8 +1,8 @@
 ### Add whatever comes to your mind!
 CompassionMode  
 Citta  
-Chita 
-Cita     
+Chita  
+Cita  
 Duo  
 Ripple    
 Metta  
