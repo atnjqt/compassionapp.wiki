@@ -29,7 +29,8 @@ There are two modules, for 1) other-compassion and 2) self-compassion.
 
 #### Trial 2: Close people
 <img src="https://github.com/atnjqt/compassionmode-app/blob/main/imgs/5.png" width=200>
-<img src="https://github.com/atnjqt/compassionmode-app/blob/main/imgs/6.png" width=200>
+<img src="https://github.com/atnjqt/compassionmode-app/blob/main/imgs/6.png" width=200>  
+
 [Discuss] Can we do animal face recognition for pets? 
 
 #### Trial 3: Acquaintances 
