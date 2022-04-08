@@ -49,6 +49,9 @@ Example prompt (Now, try make wishes for people you know of, but not too well)
 <img src="https://github.com/atnjqt/compassionmode-app/blob/main/imgs/10.png" width=200>
 <img src="https://github.com/atnjqt/compassionmode-app/blob/main/imgs/11.png" width=200>  
 
+Example video
+[[Earth zoom out]](https://www.youtube.com/watch?v=DgqAAE9Aagc "Earth zoom out")
+
 2. Highlight the user's current location  
 3. Zoom out to expand to highlighting the city, state, and the rest of the world, with the light spreading from the user’s current location in the center to the world
 
@@ -58,6 +61,8 @@ Example prompt (Now, try make wishes for people you know of, but not too well)
 2. Present the photo of the user and end with self-compassion
 <img src="https://github.com/atnjqt/compassionmode-app/blob/main/imgs/12.png" width=200> 
 
+Example video
+[[Earth zoom in]](https://www.youtube.com/watch?v=xTqWcwZaa0c "Earth zoom in")
 
 ### Compassion (self)
 Present images of the user him/herself, starting from the oldest posts to most recent
