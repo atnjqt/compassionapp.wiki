@@ -54,7 +54,7 @@ _______
 
         - Nice! this actually shows the oauth for my logged in **instagram tester account** in my browser!
 
-        ![](./img/ig_api_testing.png)
+        ![](./imgs/ig_api_testing.png)
 
     - If you click to accept and **Allow**, the redirection obviously fails for SSL but if you click again for HTTP, it just loads but GETS the `code=` included in the URL, remove trailing `#_`  at:
         - http://localhost:3000/?code=AQCS5X_wXts8_1zfAgPtoEV_5Jb1vD1Wo7x7fI.............ytbb9fHHHwb07oMR3F47uwTWjKoeVjZKydOKEjWx-FbPrw#_
@@ -177,7 +177,7 @@ ______
 
     - [http://localhost:3000/](http://localhost:3000/)
 
-    ![](./img/instafeed_react_example.png)
+    ![](./imgs/instafeed_react_example.png)
 
 #### Updating the application
 
