@@ -2,11 +2,14 @@
 
 Please see the following for documentation:
 
+
 ## App Flow
 
 - [App Components](./App-components.md)
 - [Compassion Training](./Compassion-Training.md)
 - [Compassion-Plugin.md](./Compassion-Plugin.md)
+
+    > Wiki images are saved to `./imgs`, such as [imgs/1.png](./imgs/1.png)
 
 ## Running To-do
 
