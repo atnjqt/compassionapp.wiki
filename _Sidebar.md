@@ -11,3 +11,7 @@
 **Running To-do**
 * [Candidate app names](https://github.com/atnjqt/compassionapp/wiki/Candidate-app-names)
 * [User experience questions](https://github.com/atnjqt/compassionapp/wiki/User-experience-questions)
+
+**Examples**
+* [docker compose](https://github.com/atnjqt/compassionapp/wiki/docker-compose-example)
+* [instagram api react](https://github.com/atnjqt/compassionapp/wiki/instagram-api-react-example)
