@@ -2,6 +2,8 @@
 
 - Author: [Etienne Jacquot](mailto:etiennej@upenn.edu) 03/28/2022
 
+> The below example is inteded for Meta Developer's Instagram Basic Graph API, this should be relatively similar for Facebook Login API! 
+
 ## Getting Started
 
 - **Official Meta Developer Guide for Getting Started here**: https://developers.facebook.com/docs/instagram-basic-display-api/getting-started
