@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Home] (https://github.com/atnjqt/compassionapp/wiki)
+* [Home](https://github.com/atnjqt/compassionapp/wiki)
 
 **App Flow**
 
