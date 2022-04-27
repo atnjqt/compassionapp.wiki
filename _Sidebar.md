@@ -18,5 +18,5 @@
 
 **Archive**
 * [app_components_4_10_2022](https://github.com/atnjqt/compassionapp/wiki/App-components-(4_10_2022))
-* [compassion_training_4_10_2022](https://github.com/atnjqt/compassionapp/wiki/compassion_training_4_10_2022))
+* [compassion_training_4_10_2022](https://github.com/atnjqt/compassionapp/wiki/compassion_training_4_10_2022)
 
