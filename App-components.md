@@ -1,10 +1,18 @@
 These are components needed for the app to create a compassion module.
 
+# Ratings
+* Present images of people who appear in a user's account
+* Ask them to rate the images in terms of 1) closeness and 2) complexity (feels many emotions)
+* Organize the images into the below categories to use in the compassion module. 
+* Allow a function to update these ratings 
+
 # Images
 ## Self 
 Images of the user him/herself
 * Default
   * The user’s facebook profile photo
+  * Google drive
+
 * Customize
   * Option 1
     * Scrape images that are likely to be the user him/herself.
@@ -13,29 +21,22 @@ Images of the user him/herself
   * Option 2
     * Ask the user to upload their own "compassion profile" photo.
 
-## Close people
-Images of the user's close friends and family  
-"People whom, the moment you think of, you feel happy."
+## Close people 
+### High closeness, lower complexity
+
 * Default
   * People who have been in the same photo as the user the most.
 * Customize
   * Option 1
-    * Scrape images of people who frequently appear together with the user.
-    * Present these images to the user and ask to select the ones they feel close to.
+    * Scrape images of people who frequently appear in the user's accounts.
   * Option 2
     * Ask the user to upload photos of close people.
-    * [Discuss] Can they upload images of pets?
 
 ## Acquaintances
-People that the user know of, but not very well
-Neutral people the user neither hates nor loves
+### Low complexity, mid-close complexity
 
 * Default
-  * People who are in the same photo as the user but not very often.
-  * [Discuss] Should we pick those in the middle/lower frequency? 
-
-* Customize
-  * Pick the ones who were presented to the users (Close people Option 1, above) but weren't selected as close. 
+  * People who are in the same photo as the user but not very often. 
 
 ## Strangers
 * Default
@@ -44,11 +45,13 @@ Neutral people the user neither hates nor loves
 * Customize
   * Prioritize images of other app users
 
-## [Discuss] Difficult people
+## Difficult people
+### High complexity, high closeness
+### Low closeness, low complexity
 1. (Later version) Add a function to swipe down if difficult
-2. One of the options will read "I don't like this person"
+2. One of the options will read "It's hard to wish this person well"
 3. Save this information
-4. In later practice (e.g., after a month of daily use, etc.), suggest if they would like to try doing the practice with difficult people. 
+4. In later practice (e.g., after 2-3 months of daily use), suggest if they would like to try doing the practice with difficult people. 
 
 # Wish phrases
 These are wish phrases that will be presented alongside the images
@@ -63,7 +66,7 @@ These are wish phrases that will be presented alongside the images
 * Later version
   * Users can create a wish phrase toolbox that they like to use during their compassion practice
 
-# [Discuss] Geolocation
+# Geolocation
 Users can opt into provide geolocation info
 User locations will be used to center on the map for the expansion trial in the compassion module
 
