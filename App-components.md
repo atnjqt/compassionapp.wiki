@@ -2,7 +2,7 @@ These are components needed for the app to create a compassion module.
 
 # Ratings
 * Present images of people who appear in a user's account
-* Ask them to rate the images in terms of 1) closeness and 2) complexity (feels many emotions)
+* Ask them to rate the people in terms of 1) closeness and 2) complexity of the relationship (feels many emotions)
 * Organize the images into the below categories to use in the compassion module. 
 * Allow a function to update these ratings 
 
