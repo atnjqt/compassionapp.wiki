@@ -114,6 +114,19 @@ Give options to share non-anonymously, share anonymously, or not share
   * Ask the user to manually tag if they want
 
 
+## Helpline
+  * Click (Swipe down for app) if difficult
+  * Example topics
+    * I don't "feel" any compassion
+      * Compassion is not just an emotion. Try focusing on the intention.
+    * It's hard to wish this person well
+      * Notice how you feel and stay curious. One way would be to just say “interesting!” and move on
+      * Can use this info for "difficult people" trials
+    * I feel exhausted
+      * Try self-compassion module first
+
+
+
 ## Compassion Analytics
 * [Discuss] Add a Compassion Analytics tab?
 * Send daily stats to users
@@ -132,17 +145,6 @@ Give options to share non-anonymously, share anonymously, or not share
 1. Images progress bar
 2. Ability to skip to next photo
   
-3. Helpline
-  * Swipe down if difficult
-  * Example topics
-    * I don't "feel" any compassion
-      * Compassion is not just an emotion. Try focusing on the intention.
-    * I don't like this person
-      * Notice how you feel and stay curious. One way would be to just say “interesting!” and move on
-      * Can use this info for "difficult people" trials
-    * I feel exhausted
-      * Try self-compassion module first
-
 
 # [TBD] Bringing compassion training to natural social media habitat
 Create a plugin that detects faces on your device and adds wish phrases
